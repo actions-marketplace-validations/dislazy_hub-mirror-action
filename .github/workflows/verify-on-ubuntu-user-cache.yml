@@ -21,7 +21,7 @@ jobs:
       DST_KEY: ${{ secrets.GITEE_PRIVATE_KEY }}
     steps:
     - name: Checkout source code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: Get Time
       id: get-time
@@ -31,7 +31,7 @@ jobs:
       shell: bash
 
     - name: Cache src repos
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       id: cache
       with:
         path: ${{ github.workspace }}/hub-mirror-cache
