@@ -1,7 +1,7 @@
 # Base image is pinned on purpose: the floating `ubuntu` tag jumped from 20.04
 # to 24.04 and silently changed the OpenSSH and pip defaults, which is what broke
 # this action.
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 ENV DEBIAN_FRONTEND=noninteractive \
     PYTHONUNBUFFERED=1 \
